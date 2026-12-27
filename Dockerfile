@@ -1,4 +1,4 @@
-FROM alpine:3.19.0
+FROM alpine:3.25.1
 
 COPY cidr /usr/local/bin/cidr
 RUN chmod +x /usr/local/bin/cidr
